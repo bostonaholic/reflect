@@ -22,7 +22,7 @@
     "@dotenvx/dotenvx": "^2.38.2",
     "@octokit/graphql": "9.0.6",
     "chalk": "6.0.1",
-    "commander": "15.0.0",
+    "commander": "15.1.0",
     "openai": "7.53.0",
     "ora": "9.4.1"
   },
